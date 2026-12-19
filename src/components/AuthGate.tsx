@@ -309,7 +309,7 @@ export const AuthGate: React.FC<AuthGateProps> = ({
             </div>
             <div>
               <h1 className="text-lg font-bold tracking-tight leading-snug">
-                CONTROL INTEGRAL DE FINCA ARROCERA
+                AGROCONTROL
               </h1>
               <p className="text-xs text-[#E2EBD2]">
                 {inviteToken

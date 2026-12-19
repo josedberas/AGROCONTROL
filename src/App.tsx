@@ -1923,7 +1923,7 @@ export default function App() {
         </svg>
 
         <div className="text-[22px] font-extrabold tracking-tight leading-tight text-white">
-          AgroControl
+          AGROCONTROL
         </div>
         <div className="text-[12.5px] italic text-[#CDE6C1] mt-0.5">
           Tu finca en buenas manos
@@ -2071,7 +2071,7 @@ export default function App() {
                 )}
                 <div className="min-w-0">
                   <h1 className="text-sm sm:text-xl lg:text-[23px] font-extrabold text-[#0F2417] tracking-tight leading-tight truncate">
-                    Control Integral de Finca Arrocera
+                    AGROCONTROL
                   </h1>
                   <p className="text-[11px] sm:text-[14px] italic font-semibold text-[#1E3A28] truncate">
                     {getSectionSubtitle()}

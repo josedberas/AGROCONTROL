@@ -132,7 +132,7 @@ export async function exportAiArtifactExcel(artifact: AiGeneratedArtifact): Prom
   const orientation: 'portrait' | 'landscape' = colCount >= 5 ? 'landscape' : 'portrait';
 
   const wb = new ExcelJS.Workbook();
-  wb.creator = 'AgroControl Arroz';
+  wb.creator = 'AGROCONTROL';
   wb.created = new Date();
 
   const ws = wb.addWorksheet('Informe IA', {

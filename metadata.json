@@ -1,5 +1,5 @@
 {
-  "name": "Control Integral de Finca Arrocera",
+  "name": "AGROCONTROL",
   "description": "Sistema inteligente para la administración financiera y operativa de fincas arroceras con registro por voz, lectura de facturas por cámara, liquidación de encargados e informes PDF.",
   "requestFramePermissions": ["microphone", "camera"],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]

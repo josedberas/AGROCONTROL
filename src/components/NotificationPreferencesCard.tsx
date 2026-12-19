@@ -95,7 +95,7 @@ export const NotificationPreferencesCard: React.FC<NotificationPreferencesCardPr
     }
     previewNotificationFeedback(prefs);
     const showedPush = await sendMobileNotification(
-      'Prueba de alerta AgroControl',
+      'Prueba de alerta AGROCONTROL',
       'Así sonará y vibrará tu dispositivo cuando llegue una alerta de lluvia o campo.',
       'agro-test-pref'
     );

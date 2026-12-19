@@ -105,7 +105,7 @@ export const ExecutiveReportSheet: React.FC<ExecutiveReportSheetProps> = ({
         <header className="bg-[#114C20] text-white px-5 py-3.5 border-b-2 border-[#8BAE5C] flex flex-wrap items-center justify-between gap-2">
           <div>
             <h1 className="text-[15px] font-extrabold tracking-tight leading-tight">
-              CONTROL INTEGRAL DE FINCA ARROCERA
+              AGROCONTROL
             </h1>
             <p className="text-[11px] font-medium text-[#DCE6CA] mt-0.5">
               {reportTitle} · Formato Carta 8.5 × 11 pulg.
@@ -754,7 +754,7 @@ export const ExecutiveReportSheet: React.FC<ExecutiveReportSheetProps> = ({
 
       {/* SHEET FOOTER */}
       <footer className="border-t border-[#DCE6D0] bg-[#FAFBF7] px-5 py-2 flex flex-wrap items-center justify-between gap-2 text-[9.5px] text-[#64748B]">
-        <span>Control Integral de Finca Arrocera · Resumen Ejecutivo para Directivos</span>
+        <span>AGROCONTROL · Resumen Ejecutivo para Directivos</span>
         <span className="tabular-nums">Generado: {data.generatedAtLabel} · Estándar Ref. {formatCurrency(data.benchmarkPerTarea)}/ta</span>
       </footer>
     </article>

@@ -635,7 +635,7 @@ export function buildUniqueExcelBackupFileName(
   const scopePart = scopeLabel
     ? `_${scopeLabel.replace(/[^A-Za-z0-9_\-]+/g, '_').replace(/^_+|_+$/g, '')}`
     : '';
-  return `Finca_Arrocera_${yyyy}_Respaldo${scopePart}_${yyyy}-${mm}-${dd}_${hh}-${mi}-${ss}.xlsx`;
+  return `AGROCONTROL_${yyyy}_Respaldo${scopePart}_${yyyy}-${mm}-${dd}_${hh}-${mi}-${ss}.xlsx`;
 }
 
 export async function generateAgroExcelWorkbook(
@@ -644,7 +644,7 @@ export async function generateAgroExcelWorkbook(
   timestamp = new Date()
 ): Promise<{ buffer: ArrayBuffer; fileName: string; sheetNames: string[] }> {
   const wb = new ExcelJS.Workbook();
-  wb.creator = 'Control Integral de Finca Arrocera';
+  wb.creator = 'AGROCONTROL';
   wb.created = timestamp;
   wb.calcProperties.fullCalcOnLoad = true;
 
@@ -793,7 +793,7 @@ export async function generateAgroExcelWorkbook(
 
     styleBanner(
       ws,
-      'CONTROL INTEGRAL DE FINCA ARROCERA — RESUMEN EJECUTIVO',
+      'AGROCONTROL — RESUMEN EJECUTIVO',
       `${generatedLabel} · ${
         options.scopeFarmId === 'all'
           ? 'Todas las fincas consolidadas'

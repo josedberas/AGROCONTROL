@@ -1285,7 +1285,7 @@ export function generateAgroPdf(
     doc.setTextColor(255, 255, 255);
     doc.setFont('helvetica', 'bold');
     doc.setFontSize(11);
-    doc.text('CONTROL INTEGRAL DE FINCA ARROCERA', marginX, 8.2);
+    doc.text('AGROCONTROL', marginX, 8.2);
 
     doc.setFont('helvetica', 'normal');
     doc.setFontSize(8.5);
@@ -1315,7 +1315,7 @@ export function generateAgroPdf(
     doc.setFont('helvetica', 'normal');
     doc.setFontSize(7.5);
     doc.text(
-      `Control Integral de Finca Arrocera · Reporte Ejecutivo · ${generatedAtStr}`,
+      `AGROCONTROL · Reporte Ejecutivo · ${generatedAtStr}`,
       marginX,
       pageHeight - 6
     );

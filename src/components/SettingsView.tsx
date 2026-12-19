@@ -1146,7 +1146,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                       const farmNamesList = (inv.assignedFarmIds || [])
                         .map((fid) => farmNameMap.get(fid))
                         .filter((v): v is string => Boolean(v));
-                      const whatsappText = `Hola, usa este enlace para crear tu cuenta de Encargado en Control de Finca Arrocera (${inv.label}): ${shareUrl}`;
+                      const whatsappText = `Hola, usa este enlace para crear tu cuenta de Encargado en AGROCONTROL (${inv.label}): ${shareUrl}`;
 
                       return (
                         <div

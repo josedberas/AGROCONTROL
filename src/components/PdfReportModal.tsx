@@ -166,7 +166,7 @@ export const PdfReportModal: React.FC<PdfReportModalProps> = ({
           title: PDF_REPORT_LABELS[reportType],
           text:
             executiveData?.narrative.emailBody ||
-            'Informe generado desde Control Integral de Finca Arrocera',
+            'Informe generado desde AGROCONTROL',
           files: [file],
         });
         setShareFeedback('Informe compartido correctamente.');

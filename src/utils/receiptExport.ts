@@ -312,7 +312,7 @@ export async function exportReceiptVoucherExcel(
   const currencyNumFmt = `"${prefix}"#,##0.00;-"${prefix}"#,##0.00;"${prefix}"0.00`;
 
   const wb = new ExcelJS.Workbook();
-  wb.creator = 'AgroControl Arroz';
+  wb.creator = 'AGROCONTROL';
   wb.created = new Date();
 
   const ws = wb.addWorksheet('Constancia de Pago', {

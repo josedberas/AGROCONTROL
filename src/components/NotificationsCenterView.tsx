@@ -248,7 +248,7 @@ export const NotificationsCenterView: React.FC<NotificationsCenterViewProps> = (
     setPermState(res);
     if (res === 'granted') {
       await sendMobileNotification(
-        'Notificaciones activadas en AgroControl',
+        'Notificaciones activadas en AGROCONTROL',
         'Recibirás tus avisos de aplicación, control de maleza y lluvias directo en pantalla.',
         'agro-perm-granted'
       );

@@ -3885,7 +3885,7 @@ export async function askFarmAiAssistant(
   (B) Memoria continua aprendida del cultivo ("CONOCIMIENTO APRENDIDO DEL MANEJO DEL CULTIVO").
   (C) Razonamiento lógico y conocimiento agronómico experto estilo Gemini para explicar causas, diagnosticar eficiencia, proyectar cosecha/punto de equilibrio y proponer próximos pasos concretos en arroz bajo riego en República Dominicana.`;
 
-  const systemInstruction = `Eres la Inteligencia Artificial agronómica, lógica y financiera de Control Integral de Finca Arrocera (República Dominicana, moneda RD$, superficie en tareas, arroz bajo riego).
+  const systemInstruction = `Eres la Inteligencia Artificial agronómica, lógica y financiera de AGROCONTROL (República Dominicana, moneda RD$, superficie en tareas, arroz bajo riego).
 ${modeInstructions}
 
 CAPACIDADES PRINCIPALES:

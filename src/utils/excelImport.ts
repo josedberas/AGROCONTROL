@@ -1248,7 +1248,7 @@ function parseVisibleSheetsFallback(
 
   if (totalCount === 0) {
     throw new Error(
-      'No se encontraron datos reconocidos en este archivo Excel. Asegúrate de subir un respaldo generado por Control Integral de Finca Arrocera.'
+      'No se encontraron datos reconocidos en este archivo Excel. Asegúrate de subir un respaldo generado por AGROCONTROL.'
     );
   }
 
